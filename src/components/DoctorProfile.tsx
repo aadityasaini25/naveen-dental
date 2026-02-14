@@ -6,59 +6,68 @@ interface DoctorProfileProps {
 
 export default function DoctorProfile({ onBookAppointment }: DoctorProfileProps) {
   return (
-    <section className="relative bg-white py-16 md:py-24 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 md:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-5xl font-bold mb-4 text-gray-900 tracking-tight">Meet The <span className="text-gradient-gold">Expert</span></h2>
-          <div className="w-24 h-1 bg-[#1a897f] mx-auto rounded-full mb-6"></div>
+    <section className="section-padding px-4 md:px-8 lg:px-12 overflow-hidden">
+      <div className="max-w-7xl mx-auto">
+        <div className="text-center mb-16 md:mb-24">
+          <h2 className="text-3xl md:text-6xl font-bold mb-6 font-heading text-gray-950 tracking-tight">
+            Meet The <span className="text-gradient-gold">Expert</span>
+          </h2>
+          <div className="w-24 h-1.5 bg-brandGold mx-auto rounded-full mb-8 opacity-80"></div>
         </div>
 
-        <div className="flex flex-col md:flex-row items-center gap-12 lg:gap-16">
+        <div className="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
           {/* Image Side */}
-          <div className="w-full md:w-1/3 flex justify-center">
-            <div className="relative w-72 h-72 md:w-full md:max-w-sm aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl border-4 border-white ring-1 ring-gray-100">
+          <div className="w-full md:w-5/12 flex justify-center">
+            <div className="relative w-full max-w-md aspect-[3/4] rounded-[40px] overflow-hidden shadow-elegant border-[10px] border-white ring-1 ring-gray-100 group">
               <Image
-                src="/images/doctor/WhatsApp Image 2026-02-10 at 23.08.30.jpeg"
-                alt="Dr. Gurkeerat Singh"
+                src="/images/doctor.png"
+                alt="Dr. Naveen Chauhan"
                 fill
-                className="object-cover"
+                className="object-cover object-top group-hover:scale-105 transition-transform duration-1000"
+                priority
               />
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-gray-900/60 to-transparent h-32 opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
             </div>
           </div>
 
           {/* Content Side */}
-          <div className="w-full md:w-2/3 text-center md:text-left">
-            <h3 className="text-3xl md:text-4xl font-bold text-gray-900 mb-2">
-              Dr. Gurkeerat Singh
+          <div className="w-full md:w-7/12 text-center md:text-left">
+            <h3 className="text-4xl md:text-5xl font-bold text-gray-900 mb-2 font-heading tracking-tight">
+              Dr. Naveen Chauhan
             </h3>
-            <p className="text-[#1a897f] font-bold text-lg uppercase tracking-wider mb-6">
-              Orthodontist & Implantologist
+            <p className="text-brandTeal font-bold text-sm md:text-base uppercase tracking-[0.2em] mb-8 font-medium">
+              Lead Implantologist & Dental Architect
             </p>
 
-            <div className="space-y-4 text-gray-600 text-lg leading-relaxed font-light">
+            <div className="space-y-6 text-gray-600 text-lg md:text-xl leading-relaxed font-light tracking-tight">
               <p>
-                <strong>MDS - MCODS MANGALORE, BDS - MCODS MANGALORE</strong>
+                <strong>Specialist in Advanced Dental Implants & Regenerative Dentistry</strong>
               </p>
               <p>
-                With over <strong className="text-gray-900">28 years of experience</strong>, Dr. Gurkeerat Singh is a distinguished prominent figure in the field of Orthodontics and Implantology.
+                With over <strong className="text-gray-950 font-medium">18 years of clinical excellence</strong>, Dr. Naveen Chauhan has transformed thousands of lives. Having successfully placed <strong className="text-gray-950 font-medium">10,000+ dental implants</strong>, he is recognized as a master of precision in New Delhi.
               </p>
               <p>
-                He holds the prestigious title of <strong>M.Orth</strong> from the <strong>Royal College of Surgeons, London</strong> & the <strong>Royal College of Physicians and Surgeons of Glasgow</strong>. He is also a <strong>Diplomate of the Indian Board of Orthodontics</strong>.
+                Dr. Chauhan specializes in <strong>absolutely painless procedures</strong>, ensuring that your journey to a perfect smile is as comfortable as it is life-changing. His expertise in minimally invasive techniques sets a new benchmark for dental care.
               </p>
-              <p className="italic text-gray-500 border-l-4 border-[#1a897f] pl-4 my-6">
-                Registration No: A-3973
-              </p>
+
+              <div className="bg-white/50 backdrop-blur-sm p-6 rounded-2xl border border-white my-8 shadow-sm">
+                <p className="italic text-gray-500 font-light text-base md:text-lg flex items-center gap-3">
+                  <span className="text-2xl opacity-50">📍</span>
+                  <span>Naveen Dental Clinic — Q-7, Princess Road, Model Town 1st, New Delhi</span>
+                </p>
+              </div>
+
               <p>
-                Dedicated to providing world-class dental care, he specializes in creating beautiful, functional smiles using the latest advancements in orthodontic and implant technology. His approach combines clinical precision with compassionate patient care.
+                Dr. Chauhan’s philosophy centers on <strong>Patient Education</strong> and <strong>Preventive Excellence</strong>. Every treatment is custom-designed to restore not just your teeth, but your ultimate confidence for a lifetime.
               </p>
             </div>
 
-            <div className="mt-10">
+            <div className="mt-12">
               <button
                 onClick={onBookAppointment}
-                className="bg-brandBlue text-white py-4 px-10 rounded-full font-bold text-lg hover:bg-blue-700 transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1"
+                className="bg-brandPurple text-white py-5 px-12 rounded-full font-bold text-xl shadow-elegant hover:shadow-brandPurple/20 hover:-translate-y-1 transition-all active:scale-[0.98]"
               >
-                Book a Consultation
+                Book Private Consultation
               </button>
             </div>
           </div>

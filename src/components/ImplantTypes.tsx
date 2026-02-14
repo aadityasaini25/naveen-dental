@@ -48,41 +48,53 @@ export default function ImplantTypes() {
   ];
 
   return (
-    <section className="relative bg-[#0b1120] text-white p-4 md:p-12 lg:p-16 pb-24 overflow-hidden">
-      {/* Abstract background shapes */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-blue-900/20 rounded-full blur-3xl -z-10"></div>
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-teal-900/20 rounded-full blur-3xl -z-10"></div>
-
+    <section className="section-padding px-4 md:px-8">
       <div className="max-w-7xl mx-auto relative z-10">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold text-center mb-6 tracking-tight">
+        <div className="text-center mb-16 md:mb-24">
+          <h2 className="text-3xl md:text-6xl font-bold mb-6 font-heading text-gray-950 tracking-tight">
             Advanced <span className="text-gradient-gold">Dental Implants</span>
           </h2>
-          <div className="w-24 h-1 bg-[#1a897f] mx-auto rounded-full mb-6 opacity-80"></div>
-          <p className="text-center text-gray-400 mb-8 md:text-lg max-w-3xl mx-auto font-light leading-relaxed">
-            At D32 The Dental Centre, we bring together the finest dental specialists to restore your smile with precision.
+          <div className="w-24 h-1.5 bg-brandGold mx-auto rounded-full mb-8 opacity-80"></div>
+          <p className="text-gray-500 text-lg md:text-xl font-light tracking-tight max-w-2xl mx-auto leading-relaxed">
+            At Naveen Dental Clinic, we bring together the finest specialized care to restore your smile with absolute precision.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {implantData.map((implant, index) => (
             <div
               key={index}
-              className="group bg-slate-800/80 backdrop-blur-sm border border-slate-700 text-gray-100 p-6 rounded-2xl shadow-xl hover:shadow-2xl hover:bg-slate-800 transition-all duration-300 hover:-translate-y-2"
+              className="premium-card p-8 flex flex-col h-full"
             >
-              <div className="relative bg-white/5 rounded-xl mb-6 h-48 flex items-center justify-center overflow-hidden border border-slate-700/50 group-hover:border-brandTeal/30 transition-colors">
-                <Image src={implant.image} alt={implant.title} fill className="object-contain p-4 group-hover:scale-110 transition-transform duration-500" />
+              <div className="relative bg-gray-50 rounded-[24px] mb-8 h-56 flex items-center justify-center overflow-hidden border border-gray-100/50 group-hover:border-teal-100 transition-all duration-500">
+                <Image
+                  src={implant.image}
+                  alt={implant.title}
+                  fill
+                  className="object-contain p-6 group-hover:scale-110 transition-transform duration-700"
+                />
               </div>
-              <h3 className="font-bold text-center mb-4 text-xl text-white group-hover:text-[#1a897f] transition-colors">{implant.title}</h3>
-              <p className="text-center mb-6 text-sm text-gray-400 leading-relaxed min-h-[60px]">{implant.description}</p>
-              <ul className="space-y-3">
-                {implant.benefits.map((benefit, i) => (
-                  <li key={i} className="flex items-start gap-3 text-sm text-gray-300">
-                    <span className="text-brandTeal mt-0.5">✓</span>
-                    <span className="font-light">{benefit}</span>
-                  </li>
-                ))}
-              </ul>
+
+              <h3 className="font-heading font-bold text-center mb-4 text-2xl text-gray-900 tracking-tight leading-tight">
+                {implant.title}
+              </h3>
+
+              <p className="text-center mb-8 text-sm text-gray-500 leading-relaxed font-light min-h-[60px]">
+                {implant.description}
+              </p>
+
+              <div className="mt-auto">
+                <ul className="space-y-4">
+                  {implant.benefits.map((benefit, i) => (
+                    <li key={i} className="flex items-start gap-4 text-sm text-gray-600">
+                      <div className="w-5 h-5 rounded-full bg-teal-50 flex items-center justify-center flex-shrink-0 mt-0.5">
+                        <span className="text-brandTeal text-[10px] font-bold">✓</span>
+                      </div>
+                      <span className="font-light leading-snug">{benefit}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           ))}
         </div>

@@ -3,8 +3,8 @@
 import { MessageCircle } from 'lucide-react';
 
 export default function WhatsAppButton() {
-  const phoneNumber = "+919828079898";
-  const message = "Hello! I would like to book an appointment at Veda Dentistry.";
+  const phoneNumber = "+919818970718";
+  const message = "Hello! I would like to book an appointment at Naveen Dental Clinic.";
 
   const handleClick = () => {
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;

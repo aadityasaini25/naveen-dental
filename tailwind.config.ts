@@ -13,6 +13,10 @@ export default {
         lightCream: "rgb(255, 247, 229)",
         yellow: "rgb(205, 159, 82)",
         brandBlue: "#1a897f",
+        brandTeal: "#1a897f",
+        brandTealDark: "#15726a",
+        brandGold: "#d4af37",
+        brandPurple: "#4a1d5a",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "Inter", "system-ui", "sans-serif"],

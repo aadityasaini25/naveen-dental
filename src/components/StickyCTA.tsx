@@ -7,19 +7,34 @@ export default function StickyCTA({ isVisible, onBookAppointment }: StickyCtaPro
   if (!isVisible) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 bg-black text-white p-4 z-50 transition-transform duration-300">
-      <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
-        <div className="text-center sm:text-left">
-          <h3 className="font-bold text-lg">Ready to Transform Your Smile?</h3>
-          <p className="text-sm">Professional Consultation & Digital scan</p>
-        </div>
-        <div className="flex gap-2">
-          <button onClick={onBookAppointment} className="bg-brandBlue text-white px-4 py-2 rounded-lg font-bold text-sm">
-            BOOK APPOINTMENT
-          </button>
-          <a href="tel:+919828079898" className="bg-brandBlue text-white px-4 py-2 rounded-lg font-bold text-sm">
-            CALL NOW ☏
-          </a>
+    <div className={`fixed bottom-0 left-0 right-0 z-50 transition-all duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'}`}>
+      <div className="mx-4 mb-4">
+        <div className="max-w-7xl mx-auto glass shadow-elegant border border-white/20 rounded-[32px] p-4 md:p-6 overflow-hidden relative">
+          <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-brandPurple via-brandGold to-teal-400"></div>
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6 relative z-10">
+            <div className="text-center md:text-left">
+              <h3 className="font-heading font-bold text-lg md:text-xl text-gray-900 leading-tight">
+                Ready to Transform Your <span className="text-brandPurple">Smile?</span>
+              </h3>
+              <p className="text-xs md:text-sm text-gray-500 font-light tracking-wide mt-1 uppercase">
+                Professional Consultation & Digital scan with <span className="text-brandGold font-bold">Dr. Naveen Chauhan</span>
+              </p>
+            </div>
+            <div className="flex gap-4 w-full md:w-auto">
+              <button
+                onClick={onBookAppointment}
+                className="flex-1 md:flex-none bg-brandPurple text-white px-8 py-4 rounded-2xl font-bold text-sm shadow-lg hover:shadow-brandPurple/20 transition-all active:scale-[0.98] uppercase tracking-wider"
+              >
+                Book Appointment
+              </button>
+              <a
+                href="tel:+919818970718"
+                className="flex-1 md:flex-none bg-white text-gray-900 border border-gray-100 px-8 py-4 rounded-2xl font-bold text-sm shadow-sm hover:shadow-md transition-all active:scale-[0.98] text-center uppercase tracking-wider"
+              >
+                Call Specialist 📞
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </div>

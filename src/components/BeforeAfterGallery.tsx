@@ -5,63 +5,68 @@ interface BeforeAfterGalleryProps {
 }
 
 export default function BeforeAfterGallery({ onBookAppointment }: BeforeAfterGalleryProps) {
-  const videoIds = [
-    "qvDUp9dd83E",
-    "mY2lM8mD0mI"
+  const videoData = [
+    { path: "/videos/vedio1.mp4", poster: "/videos/vedio1_thumb.png" },
+    { path: "/videos/vedio2.mp4", poster: "/videos/vedio2_thumb.png" }
   ];
 
   return (
-    <section className="p-4 md:p-8 lg:p-12 bg-orange-50">
+    <section className="section-alt section-padding max-w-7xl mx-auto px-4 md:px-8">
       <div className="max-w-6xl mx-auto">
         {/* Heading */}
-        <div className="text-center mb-8">
-          <div className="text-[#1a897f] text-sm md:text-base font-medium mb-2">
-            D32 The Dental Centre
-          </div>
-          <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-4">
+        <div className="text-center mb-16 md:mb-24">
+          <div className="uppercase tracking-[0.2em] text-[10px] md:text-sm font-bold text-gray-400 mb-4">
             Patient Success Stories
+          </div>
+          <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 font-heading tracking-tight leading-tight">
+            Witness the <span className="text-gradient-gold">Smile Magic</span>
           </h2>
+          <div className="w-24 h-1.5 bg-brandGold mx-auto rounded-full mb-8 opacity-80"></div>
         </div>
 
         {/* Video Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8 w-full mb-12">
-          {videoIds.map((id, index) => (
-            <div key={index} className="relative rounded-lg overflow-hidden shadow-lg bg-black h-[250px] md:h-[300px]">
-              <iframe
-                className="w-full h-full"
-                src={`https://www.youtube.com/embed/${id}`}
-                title={`Patient Success Story ${index + 1}`}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              ></iframe>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 w-full mb-24">
+          {videoData.map((video, index) => (
+            <div key={index} className="premium-card bg-black h-[300px] md:h-[400px] overflow-hidden group">
+              <video
+                className="w-full h-full object-contain opacity-90 group-hover:opacity-100 transition-opacity duration-700"
+                controls
+                playsInline
+                preload="metadata"
+                poster={video.poster}
+              >
+                <source src={video.path} type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
             </div>
           ))}
         </div>
 
         {/* CTA Box */}
-        <div className="text-center bg-white p-6 md:p-8 rounded-xl shadow-lg mt-8">
-          <h3 className="text-xl md:text-2xl font-bold text-gray-900 mb-4">
-            Ready for Your <span className="text-[#1a897f]">Smile Transformation?</span>
+        <div className="premium-card p-10 md:p-16 text-center bg-white border border-gray-100 shadow-elegant">
+          <h3 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 font-heading tracking-tight">
+            Ready for Your <span className="text-brandTeal">Smile Transformation?</span>
           </h3>
-          <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
-            Join hundreds of satisfied patients who have transformed their smiles with Dr. Gurkeerat Singh&apos;s expertise. Book your consultation today and take the first step towards your dream smile.
+          <p className="text-gray-500 text-lg md:text-xl mb-10 max-w-3xl mx-auto font-light leading-relaxed tracking-tight">
+            Join hundreds of satisfied patients who have discovered their confidence with <strong>Dr. Naveen Chauhan</strong>.
+            Experience the gold standard in dental implantology today.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <button
               onClick={onBookAppointment}
-              className="bg-brandBlue text-white px-8 py-3 rounded-lg font-bold text-lg hover:opacity-90 transition-colors"
+              className="bg-brandTeal text-white px-10 py-5 rounded-full font-bold text-lg shadow-lg hover:shadow-brandTeal/20 hover:-translate-y-1 hover:bg-brandTealDark transition-all"
             >
-              Book Consultation
+              Book Private Consultation
             </button>
             <a
-              href="tel:+919811063930"
-              className="bg-brandBlue text-white px-8 py-3 rounded-lg font-bold text-lg hover:opacity-90 transition-colors text-center"
+              href="tel:+919818970718"
+              className="bg-white text-brandTeal border-2 border-brandTeal px-10 py-5 rounded-full font-bold text-lg hover:shadow-brandTeal/10 hover:bg-brandTeal hover:text-white hover:-translate-y-1 transition-all text-center"
             >
-              Call Now: +91 9811063930
+              Contact Specialist ☏
             </a>
           </div>
-          <p className="text-sm text-gray-500 mt-4">
-            Professional consultation includes digital scan
+          <p className="text-xs text-gray-400 mt-8 uppercase tracking-[0.2em] font-medium">
+            Professional consultation — Includes Digital Implant Assessment
           </p>
         </div>
       </div>
