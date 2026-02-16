@@ -66,7 +66,7 @@ export default function ImplantTypes() {
               key={index}
               className="premium-card p-8 flex flex-col h-full"
             >
-              <div className="relative bg-gray-50 rounded-[24px] mb-8 h-56 flex items-center justify-center overflow-hidden border border-gray-100/50 group-hover:border-teal-100 transition-all duration-500">
+              <div className="relative bg-gray-50 rounded-[24px] mb-8 h-56 flex items-center justify-center overflow-hidden border border-gray-100/50 group-hover:border-primary/20 transition-all duration-500">
                 <Image
                   src={implant.image}
                   alt={implant.title}
@@ -87,8 +87,8 @@ export default function ImplantTypes() {
                 <ul className="space-y-4">
                   {implant.benefits.map((benefit, i) => (
                     <li key={i} className="flex items-start gap-4 text-sm text-gray-600">
-                      <div className="w-5 h-5 rounded-full bg-teal-50 flex items-center justify-center flex-shrink-0 mt-0.5">
-                        <span className="text-brandTeal text-[10px] font-bold">✓</span>
+                      <div className="w-5 h-5 rounded-full bg-primary-light flex items-center justify-center flex-shrink-0 mt-0.5">
+                        <span className="text-primary text-[10px] font-bold">✓</span>
                       </div>
                       <span className="font-light leading-snug">{benefit}</span>
                     </li>

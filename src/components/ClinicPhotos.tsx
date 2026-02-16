@@ -6,10 +6,10 @@ interface ClinicPhotosProps {
 
 export default function ClinicPhotos({ onBookAppointment }: ClinicPhotosProps) {
   const photos = [
-    '/images/clinic/2021-02-11.jpg',
-    '/images/clinic/2021-02-11-2.jpg',
-    '/images/clinic/2022-08-09.jpg',
-    '/images/clinic/6961dfb147663a1500857b38.jpg.avif'
+    '/images/clinic/clinic1.jpg',
+    '/images/clinic/clinic2.png',
+    '/images/clinic/clinic3.png',
+    '/images/clinic/clinic4.jpg'
   ];
 
   return (
@@ -48,7 +48,7 @@ export default function ClinicPhotos({ onBookAppointment }: ClinicPhotosProps) {
         <div className="text-center">
           <button
             onClick={onBookAppointment}
-            className="bg-brandPurple text-white py-5 px-12 rounded-full font-bold text-xl shadow-elegant hover:shadow-brandPurple/20 hover:-translate-y-1 transition-all active:scale-[0.98]"
+            className="bg-primary text-gray-950 py-5 px-12 rounded-full font-bold text-xl shadow-elegant hover:shadow-primary/20 hover:-translate-y-1 transition-all active:scale-[0.98] hover:bg-primary-hover"
           >
             Schedule a Personal Tour
           </button>

@@ -34,7 +34,7 @@ export default function AboutSection() {
                                 "Advanced Implant Technology"
                             ].map((item, index) => (
                                 <li key={index} className="flex items-start gap-4 text-lg text-gray-600 font-light">
-                                    <span className="text-brandTeal text-2xl">✓</span>
+                                    <span className="text-primary text-2xl">✓</span>
                                     <span>{item}</span>
                                 </li>
                             ))}

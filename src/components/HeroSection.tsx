@@ -9,7 +9,7 @@ export default function HeroSection({ onBookAppointment }: HeroSectionProps) {
     <section className="relative section-padding max-w-7xl mx-auto overflow-hidden px-4 md:px-8">
       {/* Decorative background element */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-brandPurple/5 rounded-full blur-3xl -z-10 animate-pulse"></div>
-      <div className="absolute bottom-0 left-0 w-64 h-64 bg-teal-500/5 rounded-full blur-3xl -z-10"></div>
+      <div className="absolute bottom-0 left-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -z-10"></div>
 
       <div className="text-center mb-16 md:mb-24">
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-[1.1] tracking-tight text-gray-900 font-heading">
@@ -41,7 +41,7 @@ export default function HeroSection({ onBookAppointment }: HeroSectionProps) {
 
         {/* Special Offer Section */}
         <div className="lg:flex-1 relative group">
-          <div className="absolute inset-0 bg-gradient-to-r from-brandPurple to-teal-400 rounded-[32px] blur-xl opacity-10 group-hover:opacity-20 transition duration-1000"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-brandPurple to-primary rounded-[32px] blur-xl opacity-10 group-hover:opacity-20 transition duration-1000"></div>
           <div className="relative bg-gray-950 p-8 md:p-12 rounded-[32px] text-center shadow-elegant border border-gray-800">
             <h2 className="text-2xl md:text-4xl font-bold mb-4 tracking-tight text-white font-heading italic">Advanced Dental Implants</h2>
             <div className="w-20 h-1.5 bg-brandGold mx-auto rounded-full mb-8 opacity-80"></div>
@@ -85,13 +85,13 @@ export default function HeroSection({ onBookAppointment }: HeroSectionProps) {
       <div className="flex flex-col gap-5 mb-24 md:flex-row md:justify-center">
         <button
           onClick={onBookAppointment}
-          className="bg-brandTeal text-white py-5 px-12 rounded-full font-bold text-xl shadow-elegant hover:shadow-brandTeal/20 hover:-translate-y-1 hover:bg-brandTealDark transition-all md:min-w-[280px]"
+          className="bg-primary text-gray-950 py-5 px-12 rounded-full font-bold text-xl shadow-elegant hover:shadow-primary/20 hover:-translate-y-1 hover:bg-primary-hover transition-all md:min-w-[280px]"
         >
           Book Consultation
         </button>
         <a
           href="tel:+919818970718"
-          className="bg-white text-brandTeal border-2 border-brandTeal py-5 px-12 rounded-full font-bold text-xl text-center shadow-sm hover:shadow-elegant hover:bg-brandTeal hover:text-white hover:-translate-y-1 transition-all md:min-w-[280px]"
+          className="bg-white text-primary border-2 border-primary py-5 px-12 rounded-full font-bold text-xl text-center shadow-sm hover:shadow-elegant hover:bg-primary hover:text-gray-950 hover:-translate-y-1 transition-all md:min-w-[280px]"
         >
           Call Specialist ☏
         </a>
@@ -116,7 +116,7 @@ export default function HeroSection({ onBookAppointment }: HeroSectionProps) {
               key={index}
               className="bg-white p-8 rounded-[32px] border border-gray-100 shadow-sm hover:shadow-elegant hover:-translate-y-2 transition-all duration-500 group"
             >
-              <div className="bg-teal-50 w-20 h-20 rounded-2xl flex items-center justify-center mb-6 group-hover:rotate-3 transition-all duration-500">
+              <div className="bg-primary-light w-20 h-20 rounded-2xl flex items-center justify-center mb-6 group-hover:rotate-3 transition-all duration-500">
                 <Image src={usp.icon} alt={usp.title} width={40} height={40} className="w-10 h-10 object-contain" />
               </div>
               <h4 className="font-heading font-bold text-xl text-gray-900 mb-3 leading-tight">{usp.title}</h4>

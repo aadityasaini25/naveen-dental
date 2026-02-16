@@ -35,7 +35,7 @@ export default function DoctorProfile({ onBookAppointment }: DoctorProfileProps)
             <h3 className="text-4xl md:text-5xl font-bold text-gray-900 mb-2 font-heading tracking-tight">
               Dr. Naveen Chauhan
             </h3>
-            <p className="text-brandTeal font-bold text-sm md:text-base uppercase tracking-[0.2em] mb-8 font-medium">
+            <p className="text-primary font-bold text-sm md:text-base uppercase tracking-[0.2em] mb-8 font-medium">
               Lead Implantologist & Dental Architect
             </p>
 

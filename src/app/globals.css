@@ -8,6 +8,10 @@
     --brand-gold: #d4af37;
     --brand-blue: #0056b3;
     --brand-purple-depth: #4a1d5a;
+    --primary-color: #d4af37;
+    --primary-hover: #b5932b;
+    --primary-light: #f9f3dd;
+    --primary-foreground: #1a1a1a;
     --bg-medical-light: #f8fafc;
     --bg-lavender-soft: #f6f2fb;
     --glass-border: rgba(255, 255, 255, 0.2);
@@ -62,7 +66,7 @@
   }
 
   .text-gradient-gold {
-    background: linear-gradient(135deg, #1a897f 0%, #4fd1c5 50%, #1a897f 100%);
+    background: linear-gradient(135deg, #d4af37 0%, #f3e5b5 50%, #d4af37 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -284,7 +288,7 @@
 
   /* WhatsApp float button */
   .whatsapp-float {
-    @apply fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-colors z-50 animate-bounce;
+    @apply fixed bottom-6 right-6 bg-primary text-white p-4 rounded-full shadow-lg hover:bg-primary-hover transition-colors z-50 animate-bounce;
   }
 
   /* Animated background */
@@ -305,7 +309,7 @@
   }
 
   .animated-bg .circle:nth-child(3) {
-    @apply top-1/2 left-1/4 w-16 h-16 bg-green-200 animate-ping;
+    @apply top-1/2 left-1/4 w-16 h-16 bg-primary/20 animate-ping;
   }
 }
 
@@ -558,7 +562,7 @@ select:focus {
   appearance: none;
   width: 20px;
   height: 20px;
-  background: #1a897f;
+  background: #d4af37;
   border: 2px solid white;
   border-radius: 50%;
   cursor: pointer;
@@ -568,7 +572,7 @@ select:focus {
 .sliderimg .slider::-moz-range-thumb {
   width: 20px;
   height: 20px;
-  background: #1a897f;
+  background: #d4af37;
   border: 2px solid white;
   border-radius: 50%;
   cursor: pointer;

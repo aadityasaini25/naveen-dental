@@ -13,7 +13,7 @@ export default function TransformingSmiles({ onBookAppointment }: TransformingSm
         </h2>
         <div className="w-24 h-1.5 bg-brandGold mx-auto rounded-full mb-6 opacity-80"></div>
         <p className="text-gray-500 text-lg md:text-xl font-light tracking-tight max-w-2xl mx-auto">
-          Witness the life-changing results of our <span className="text-brandTeal font-medium">Painless Dental Implants</span>.
+          Witness the life-changing results of our <span className="text-primary font-medium">Painless Dental Implants</span>.
         </p>
       </div>
 
@@ -35,7 +35,7 @@ export default function TransformingSmiles({ onBookAppointment }: TransformingSm
                 <span className="text-xs mt-3 uppercase tracking-widest text-gray-400 font-bold">Before</span>
               </div>
               <div className="flex flex-col items-center">
-                <div className="bg-teal-50/30 rounded-2xl p-2 w-full border border-teal-100/50">
+                <div className="bg-primary-light/30 rounded-2xl p-2 w-full border border-primary/20">
                   <div className="relative w-full aspect-square md:aspect-video lg:aspect-square overflow-hidden rounded-xl shadow-inner">
                     <Image
                       src={`/images/results/${i}after.png`}
@@ -45,7 +45,7 @@ export default function TransformingSmiles({ onBookAppointment }: TransformingSm
                     />
                   </div>
                 </div>
-                <span className="text-xs mt-3 uppercase tracking-widest text-brandTeal font-bold">After</span>
+                <span className="text-xs mt-3 uppercase tracking-widest text-primary font-bold">After</span>
               </div>
             </div>
           </div>
@@ -73,7 +73,7 @@ export default function TransformingSmiles({ onBookAppointment }: TransformingSm
           </div>
           <button
             onClick={onBookAppointment}
-            className="w-full bg-brandTeal text-white py-5 rounded-[20px] font-bold text-xl hover:scale-[1.02] hover:bg-brandTealDark transition-all shadow-xl hover:shadow-brandTeal/20 active:scale-[0.98]"
+            className="w-full bg-primary text-gray-950 py-5 rounded-[20px] font-bold text-xl hover:scale-[1.02] hover:bg-primary-hover transition-all shadow-xl hover:shadow-primary/20 active:scale-[0.98]"
           >
             Request a Call back ➤
           </button>

@@ -28,7 +28,7 @@ export default function CTABox({ onBookAppointment }: CTABoxProps) {
           <div className="max-w-md mx-auto relative z-10">
             <button
               onClick={onBookAppointment}
-              className="w-full bg-white text-gray-950 py-5 rounded-[20px] font-bold text-xl hover:scale-[1.02] transition-all shadow-xl active:scale-[0.98]"
+              className="w-full bg-primary text-gray-950 py-5 rounded-[20px] font-bold text-xl hover:scale-[1.02] transition-all shadow-xl active:scale-[0.98] hover:bg-primary-hover hover:shadow-primary/20"
             >
               Request a Call back ➤
             </button>

@@ -73,15 +73,15 @@ export default function PopupForm({ isOpen, onClose, minutes, seconds }: PopupFo
       <div className="bg-white rounded-lg p-6 w-full max-w-xl max-h-[90vh] overflow-y-auto">
         {/* Header */}
         <div className="flex justify-between items-center mb-4">
-          <h2 className="text-xl md:text-2xl font-bold text-[#01659e]">Book Your Appointment</h2>
+          <h2 className="text-xl md:text-2xl font-bold text-primary">Book Your Appointment</h2>
           <button onClick={onClose} className="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
         </div>
 
         {/* Offer info */}
-        <div className="bg-gray-50 p-3 md:p-4 rounded-lg mb-4 border-l-4 border-[#01659e]">
+        <div className="bg-gray-50 p-3 md:p-4 rounded-lg mb-4 border-l-4 border-primary">
           <p className="text-sm md:text-base text-gray-700 text-center">
             <strong>Includes:</strong> Professional Consultation & Digital Scan
-            <span className="text-[#01659e] font-bold"> with Our Implantology Specialist</span>
+            <span className="text-primary font-bold"> with Our Implantology Specialist</span>
           </p>
         </div>
 
@@ -102,7 +102,7 @@ export default function PopupForm({ isOpen, onClose, minutes, seconds }: PopupFo
               type="text"
               name="fullName"
               required
-              className="w-full p-2 md:p-3 border border-gray-300 rounded-lg"
+              className="w-full p-2 md:p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
             />
           </div>
 
@@ -112,7 +112,7 @@ export default function PopupForm({ isOpen, onClose, minutes, seconds }: PopupFo
               type="tel"
               name="phoneNumber"
               required
-              className="w-full p-2 md:p-3 border border-gray-300 rounded-lg"
+              className="w-full p-2 md:p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
             />
           </div>
 
@@ -122,7 +122,7 @@ export default function PopupForm({ isOpen, onClose, minutes, seconds }: PopupFo
               type="email"
               name="email"
               required
-              className="w-full p-2 md:p-3 border border-gray-300 rounded-lg"
+              className="w-full p-2 md:p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
             />
           </div>
 
@@ -133,13 +133,13 @@ export default function PopupForm({ isOpen, onClose, minutes, seconds }: PopupFo
               required
               rows={2}
               placeholder="Briefly describe your dental issue"
-              className="w-full p-2 md:p-3 border border-gray-300 rounded-lg"
+              className="w-full p-2 md:p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
             ></textarea>
           </div>
 
           <button
             type="submit"
-            className="w-full bg-brandBlue text-white py-3 md:py-4 rounded-lg font-bold text-lg hover:opacity-90 transition-colors"
+            className="w-full bg-primary text-gray-950 py-3 md:py-4 rounded-lg font-bold text-lg hover:bg-primary-hover shadow-lg hover:shadow-primary/20 transition-all transform hover:-translate-y-1"
           >
             Book Appointment
           </button>

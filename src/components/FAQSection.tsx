@@ -53,10 +53,10 @@ export default function FAQSection() {
                 onClick={() => toggleFAQ(index)}
                 className="w-full p-6 md:p-8 text-left font-bold flex justify-between items-center group"
               >
-                <span className={`flex-grow pr-6 text-lg md:text-xl font-heading tracking-tight transition-colors duration-300 ${openFAQ === index ? 'text-brandPurple' : 'text-gray-900 group-hover:text-brandTeal'}`}>
+                <span className={`flex-grow pr-6 text-lg md:text-xl font-heading tracking-tight transition-colors duration-300 ${openFAQ === index ? 'text-brandPurple' : 'text-gray-900 group-hover:text-primary'}`}>
                   {faq.question}
                 </span>
-                <span className={`w-10 h-10 rounded-full flex items-center justify-center transition-all duration-500 border ${openFAQ === index ? 'bg-brandPurple text-white border-brandPurple rotate-180' : 'bg-gray-50 text-gray-400 border-gray-100 group-hover:border-teal-100 group-hover:text-brandTeal'}`}>
+                <span className={`w-10 h-10 rounded-full flex items-center justify-center transition-all duration-500 border ${openFAQ === index ? 'bg-brandPurple text-white border-brandPurple rotate-180' : 'bg-gray-50 text-gray-400 border-gray-100 group-hover:border-primary/20 group-hover:text-primary'}`}>
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M19 9l-7 7-7-7" />
                   </svg>

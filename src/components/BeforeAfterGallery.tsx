@@ -45,7 +45,7 @@ export default function BeforeAfterGallery({ onBookAppointment }: BeforeAfterGal
         {/* CTA Box */}
         <div className="premium-card p-10 md:p-16 text-center bg-white border border-gray-100 shadow-elegant">
           <h3 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 font-heading tracking-tight">
-            Ready for Your <span className="text-brandTeal">Smile Transformation?</span>
+            Ready for Your <span className="text-primary">Smile Transformation?</span>
           </h3>
           <p className="text-gray-500 text-lg md:text-xl mb-10 max-w-3xl mx-auto font-light leading-relaxed tracking-tight">
             Join hundreds of satisfied patients who have discovered their confidence with <strong>Dr. Naveen Chauhan</strong>.
@@ -54,13 +54,13 @@ export default function BeforeAfterGallery({ onBookAppointment }: BeforeAfterGal
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <button
               onClick={onBookAppointment}
-              className="bg-brandTeal text-white px-10 py-5 rounded-full font-bold text-lg shadow-lg hover:shadow-brandTeal/20 hover:-translate-y-1 hover:bg-brandTealDark transition-all"
+              className="bg-primary text-gray-950 px-10 py-5 rounded-full font-bold text-lg shadow-lg hover:shadow-primary/20 hover:-translate-y-1 hover:bg-primary-hover transition-all"
             >
               Book Private Consultation
             </button>
             <a
               href="tel:+919818970718"
-              className="bg-white text-brandTeal border-2 border-brandTeal px-10 py-5 rounded-full font-bold text-lg hover:shadow-brandTeal/10 hover:bg-brandTeal hover:text-white hover:-translate-y-1 transition-all text-center"
+              className="bg-white text-primary border-2 border-primary px-10 py-5 rounded-full font-bold text-lg hover:shadow-primary/10 hover:bg-primary hover:text-gray-950 hover:-translate-y-1 transition-all text-center"
             >
               Contact Specialist ☏
             </a>

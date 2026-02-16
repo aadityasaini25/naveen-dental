@@ -51,7 +51,7 @@ export default function GoogleReviews() {
           {reviews.map((review, index) => (
             <div key={index} className="premium-card p-8 flex flex-col items-start h-full">
               <div className="flex items-center gap-4 mb-8">
-                <div className="w-14 h-14 bg-gradient-to-br from-brandPurple to-teal-500 rounded-2xl flex items-center justify-center text-white font-bold text-xl shadow-lg transform -rotate-3 group-hover:rotate-0 transition-transform duration-500">
+                <div className="w-14 h-14 bg-gradient-to-br from-brandPurple to-primary rounded-2xl flex items-center justify-center text-white font-bold text-xl shadow-lg transform -rotate-3 group-hover:rotate-0 transition-transform duration-500">
                   {review.initials}
                 </div>
                 <div>

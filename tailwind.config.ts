@@ -16,7 +16,12 @@ export default {
         brandTeal: "#1a897f",
         brandTealDark: "#15726a",
         brandGold: "#d4af37",
-        brandPurple: "#4a1d5a",
+        primary: {
+          DEFAULT: "#d4af37", // Gold from brandGold
+          hover: "#b5932b",   // Darker gold
+          light: "#f9f3dd",   // Light cream/gold tint for backgrounds
+          foreground: "#1a1a1a", // Dark text for contrast on gold
+        },
       },
       fontFamily: {
         sans: ["var(--font-inter)", "Inter", "system-ui", "sans-serif"],
