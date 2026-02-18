@@ -65,7 +65,7 @@ export default function DoctorProfile({ onBookAppointment }: DoctorProfileProps)
             <div className="mt-12">
               <button
                 onClick={onBookAppointment}
-                className="bg-brandPurple text-white py-5 px-12 rounded-full font-bold text-xl shadow-elegant hover:shadow-brandPurple/20 hover:-translate-y-1 transition-all active:scale-[0.98]"
+                className="bg-primary text-gray-950 py-5 px-12 rounded-full font-bold text-xl shadow-elegant hover:shadow-primary/20 hover:-translate-y-1 transition-all active:scale-[0.98] hover:bg-primary-hover"
               >
                 Book Private Consultation
               </button>
