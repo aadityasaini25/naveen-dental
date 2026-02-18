@@ -7,9 +7,8 @@ interface ClinicPhotosProps {
 export default function ClinicPhotos({ onBookAppointment }: ClinicPhotosProps) {
   const photos = [
     '/images/clinic/clinic1.jpg',
-    '/images/clinic/clinic2.png',
-    '/images/clinic/clinic3.png',
-    '/images/clinic/clinic4.jpg'
+    '/images/clinic/image1.jpg',
+    '/images/clinic/image2.jpg'
   ];
 
   return (
@@ -27,18 +26,18 @@ export default function ClinicPhotos({ onBookAppointment }: ClinicPhotosProps) {
         </div>
 
         {/* Photos Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 mb-20">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 mb-20">
           {photos.map((img, i) => (
             <div
               key={i}
-              className="premium-card h-80 md:h-[450px] lg:h-[550px] relative overflow-hidden border-8 border-white"
+              className="premium-card h-80 md:h-[400px] lg:h-[450px] relative overflow-hidden border-8 border-white"
             >
               <Image
                 src={img}
                 alt={`Naveen Dental Clinic Interior ${i + 1}`}
                 fill
                 className="object-cover transition-transform duration-1000 group-hover:scale-105"
-                sizes="(max-width: 768px) 100vw, 50vw"
+                sizes="(max-width: 768px) 100vw, 33vw"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-gray-900/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
             </div>

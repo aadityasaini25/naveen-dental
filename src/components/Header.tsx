@@ -14,7 +14,7 @@ export default function Header({ onBookAppointment }: HeaderProps) {
             alt="Naveen Dental Clinic Logo"
             width={414}
             height={414}
-            className="h-14 md:h-20 w-auto mx-auto mb-2 md:mb-0 md:mx-0 hover:scale-105 transition-transform duration-300 object-contain"
+            className="h-24 md:h-36 w-auto mx-auto mb-2 md:mb-0 md:mx-0 hover:scale-105 transition-transform duration-300 object-contain"
           />
           <div className="hidden md:block w-px h-12 bg-gray-200 mx-3"></div>
           <a
