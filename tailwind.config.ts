@@ -16,6 +16,7 @@ export default {
         brandTeal: "#1a897f",
         brandTealDark: "#15726a",
         brandGold: "#d4af37",
+        brandPurple: "#5B216E",
         primary: {
           DEFAULT: "#d4af37", // Gold from brandGold
           hover: "#b5932b",   // Darker gold
